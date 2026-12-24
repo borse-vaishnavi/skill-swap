@@ -1,0 +1,10 @@
+-- Initial schema migration for SkillSwap (Microsoft SQL Server)
+-- Add tables here as domain entities are introduced.
+-- Example:
+-- CREATE TABLE dbo.users (
+--     id BIGINT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+--     email NVARCHAR(255) NOT NULL UNIQUE,
+--     full_name NVARCHAR(150) NOT NULL,
+--     created_at DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+--     updated_at DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
+-- );
